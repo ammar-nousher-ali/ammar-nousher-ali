@@ -6,9 +6,9 @@
 Building scalable mobile apps, backend systems, and AI-powered tools from Pakistan.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0077B5)](https://www.linkedin.com/in/ammar-nousher-ali-680382309/)
+[![X](https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=white)](https://x.com/ammarnousher)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-0D1117?style=for-the-badge&logo=stackoverflow&logoColor=F58025)](https://stackoverflow.com/users/13174552)
 [![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:ammarnousher773@gmail.com)
-
 </div>
 
 ---
