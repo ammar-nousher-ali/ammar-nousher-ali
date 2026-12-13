@@ -1,57 +1,49 @@
-<h1 align="center">Hi 👋, I'm Ammar nousher ali</h1>
-<h3 align="center">A Passionate Software Engineer from Pakistan</h3>
-<p align="center">  
- <a href="https://www.linkedin.com/in/ammar-nousher-ali-680382309/">
-    <img alt="Ammar's LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-</p>
-<br />
+<div align="center">
 
-- 🔭 I’m currently working on **Students platform using Golang**
+# Ammar Nousher Ali
 
-- 🌱 I’m currently learning **Golang**
+**Senior Android Engineer & Full-Stack Builder**  
+Building scalable mobile apps, backend systems, and AI-powered tools from Pakistan.
 
-- 👨‍💻 All of my projects are available at [https://github.com/ammar-nousher-ali?tab=repositories](https://github.com/ammar-nousher-ali?tab=repositories)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0077B5)](https://www.linkedin.com/in/ammar-nousher-ali-680382309/)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-0D1117?style=for-the-badge&logo=stackoverflow&logoColor=F58025)](https://stackoverflow.com/users/13174552)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:ammarnousher773@gmail.com)
 
-- 💬 Ask me about **Android, Java, Kotlin, MVVM**
+</div>
 
-- 📫 How to reach me **ammarnousher773@gmail.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/ammar-nousher-ali-680382309/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="ammar-nousher-393036205" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/13174552" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="13174552" height="30" width="40" /></a>
-</p>
+### About
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-  <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> 
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a>
-  <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> 
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a>   </p>
+- 📱 **Mobile Engineering:** Senior Android developer specializing in **Kotlin**, **Java**, and **Jetpack Compose**, with experience delivering real-time video, GIS/location tracking, and civic workflows for U.S. public-sector platforms.
+- ⚙️ **Backend & Full-Stack:** Architecting APIs and web platforms with **Golang**, **Node.js**, **React**, and **MySQL / MongoDB**.
+- 🚀 **Indie Products:** Creator at **Droid Inventions** — building and shipping consumer apps including [**Droid Football**](https://droidfootball.com) and **Wild Echo**.
+- 🤖 **Workflow:** Leveraging AI-assisted engineering and clean architecture (MVVM, Repository pattern) for rapid, maintainable product delivery.
 
-<!-- 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ammar-nousher-ali&count_private=true&show_icons=true" />
-</p> 
--->
+---
 
+### Tech Stack
 
+**Mobile & Frontend**  
+![Android](https://img.shields.io/badge/Android-0D1117?style=for-the-badge&logo=android&logoColor=3DDC84)
+![Kotlin](https://img.shields.io/badge/Kotlin-0D1117?style=for-the-badge&logo=kotlin&logoColor=7F52FF)
+![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-0D1117?style=for-the-badge&logo=jetpackcompose&logoColor=4285F4)
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-<br />
+**Backend, Cloud & Tools**  
+![Go](https://img.shields.io/badge/Go-0D1117?style=for-the-badge&logo=go&logoColor=00ADD8)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Firebase](https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37)
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ammar-nousher-ali&" />
-</p>
+---
 
+### GitHub Activity
 
-<br />
-<p align="center" >
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ammar-nousher-ali&show_icons=true&locale=en&layout=compact" alt="ammar-nousher-ali" />
-</p>
-
-
+<div align="center">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ammar-nousher-ali&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ammar-nousher-ali&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</div>
