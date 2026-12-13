@@ -17,7 +17,7 @@ Building scalable mobile apps, backend systems, and AI-powered tools from Pakist
 ### About
 
 - 📱 **Mobile Engineering:** Senior Android developer specializing in **Kotlin**, **Java**, and **Jetpack Compose**, with experience delivering real-time video, GIS/location tracking, and civic workflows for U.S. public-sector platforms.
-- ⚙️ **Backend & Full-Stack:** Architecting APIs and web platforms with **Golang**, **Node.js**, **React**, and **MySQL / MongoDB**.
+- ⚙️ **Backend & Full-Stack:** Architecting APIs and web platforms with **Golang**, **Node.js**, **React**, and **MySQL**.
 - 🚀 **Indie Products:** Creator at **Droid Inventions** — building and shipping consumer apps including [**Droid Football**](https://droidfootball.com) and **Wild Echo**.
 - 🤖 **Workflow:** Leveraging AI-assisted engineering and clean architecture (MVVM, Repository pattern) for rapid, maintainable product delivery.
 
@@ -37,7 +37,6 @@ Building scalable mobile apps, backend systems, and AI-powered tools from Pakist
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ---
